@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.1.0/MultiFinder_Setup.exe",
-  "sha256": "c3125978059ac52ac32734fdd148a90a12565a362406d7589013ed0e16301e94",
-  "notes": "Bibliothèque avec licence, interface plus calme : plus d'onde et moins d'animations."
+  "version": "2.2.0",
+  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.2.0/MultiFinder_Setup.exe",
+  "sha256": "003ede8dea2541533f129f9b25d1c3c8a8df192834841ce7f9eab6d3cfa2c141",
+  "notes": "Licence demandée dès l'installation, jeux Steam lancés par Steam avec l'overlay, pseudo à choisir soi-même."
 }
