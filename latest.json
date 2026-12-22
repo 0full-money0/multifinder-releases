@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.2.0/MultiFinder_Setup.exe",
-  "sha256": "003ede8dea2541533f129f9b25d1c3c8a8df192834841ce7f9eab6d3cfa2c141",
-  "notes": "Licence demandée dès l'installation, jeux Steam lancés par Steam avec l'overlay, pseudo à choisir soi-même."
+  "version": "2.2.1",
+  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.2.1/MultiFinder_Setup.exe",
+  "sha256": "d26dfee7ced84ec59bba15f6770d5da8814846eaea219a94a0b63e66568669be",
+  "notes": "Les mises à jour ne se perdent plus : MultiFinder les cherche aussi pendant qu'il est ouvert et réessaie si Internet coupe."
 }
