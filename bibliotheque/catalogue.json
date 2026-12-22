@@ -3,10 +3,30 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 1,
-  "emis": 1797933356,
+  "seq": 2,
+  "emis": 1797935889,
   "admin": "full_money",
-  "apps": []
+  "apps": [
+   {
+    "num": 1,
+    "id": "pave-the-universe",
+    "nom": "Pave The Universe",
+    "description": "",
+    "pochette": "",
+    "pochette_sha256": "",
+    "version": "1.0.0",
+    "gen": 1,
+    "tag": "app1-pave-the-universe-v1.0.0",
+    "index_sha256": "452010b54cd1542109938a525d5774a3c5d83e8a97329e6004ed4b585ff87d37",
+    "index_taille": 5328,
+    "taille_telechargement": 246427907,
+    "taille_installee": 503780121,
+    "obligatoire": true,
+    "verrou": true,
+    "retiree": false,
+    "publiee": 1797935888
+   }
+  ]
  },
- "sig": "D6vmlpYSqy4M5dxxWZm/LVdqRoBknlDWFx7NT3BxXt55HU21AZBMOwT44dLGaVbKhUPE93fyAsoiqHHL7sRfCg=="
+ "sig": "fM+osOUU/S2dtnYrF9purbh4K7ZQ2FMiep5jAVvoXpfGH0qge0X5mv8QEutm+DGsXwNGSv19KRnjTjlw7HdABw=="
 }
