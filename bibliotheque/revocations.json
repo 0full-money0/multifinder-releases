@@ -3,11 +3,13 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 1,
-  "emis": 1797933356,
+  "seq": 2,
+  "emis": 1797935938,
   "grace_jours": 30,
   "licences": [],
-  "remplacees": []
+  "remplacees": [
+   "2e78e5a379e4dc68"
+  ]
  },
- "sig": "IrXXbuAp63YAEVYC9JY7hFsOUiAomZ3MMXwqtuoFZdpzia0QVmpV4dNo3P6kCw8vNQrkQcbq2ruCYMfhE+tbDQ=="
+ "sig": "scipk6sSm4n16RUJMQu5tFqf1kxoBzqRdGD7ZP+CHzxBDyqLow3LzKHV2OlyEl5/jZaZNKhAAr53voZN0VW0AA=="
 }
