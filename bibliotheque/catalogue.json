@@ -1,0 +1,12 @@
+{
+ "type": "mf-catalogue",
+ "kid": "ca6a8b46",
+ "doc": {
+  "v": 1,
+  "seq": 1,
+  "emis": 1797933356,
+  "admin": "full_money",
+  "apps": []
+ },
+ "sig": "D6vmlpYSqy4M5dxxWZm/LVdqRoBknlDWFx7NT3BxXt55HU21AZBMOwT44dLGaVbKhUPE93fyAsoiqHHL7sRfCg=="
+}
