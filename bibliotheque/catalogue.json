@@ -3,10 +3,41 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 7,
-  "emis": 1798010211,
+  "seq": 8,
+  "emis": 1798016035,
   "admin": "full_money",
-  "apps": [],
+  "apps": [
+   {
+    "num": 1,
+    "id": "pave-the-universe",
+    "nom": "Pave The Universe",
+    "description": "Ta planète d'origine t'a envoyé avec ton équipe d'aliens pour une seule mission : paver toute la planète, jusqu'au dernier mètre carré. Creuse, nivelle, taille tes pavés, monte des usines et des robots, et conquiers une petite planète sauvage. Seul ou jusqu'à 8.",
+    "pochette": "",
+    "pochette_sha256": "",
+    "version": "1.0.0",
+    "gen": 1,
+    "tag": "app1-pave-the-universe-v1.0.0",
+    "index_sha256": "452010b54cd1542109938a525d5774a3c5d83e8a97329e6004ed4b585ff87d37",
+    "index_taille": 5328,
+    "taille_telechargement": 246427907,
+    "taille_installee": 503780121,
+    "obligatoire": true,
+    "verrou": true,
+    "retiree": true,
+    "publiee": 1797935888,
+    "joueurs": "À plusieurs, en ligne",
+    "steam": "5551820",
+    "visuel": "5551820",
+    "image": "steam",
+    "version_programme": "",
+    "droits": {
+     "reponse": "",
+     "licence": ""
+    },
+    "temoins": [],
+    "cle_magasin": "YGtH9vzXIcupb2YiB3HPckWD6FuGhbWZ"
+   }
+  ],
   "steam": [
    {
     "appid": "5551820",
@@ -54,5 +85,5 @@
    "url": "https://multifinder.multifinder.workers.dev"
   }
  },
- "sig": "k25JrQNDDyerQWBv/w2Oj4nSVlsFxqTx7uL6qdfIjdR/U+I1xWDhVOsMLQePL69evvXaRKBZby/jkArXO9GbDA=="
+ "sig": "0rjjxVW+wAI3etGYUOQcTa5FUhHj5iYep7h34ma5YEu0W0VFMp0JykZuXLkL4eE93OfpW4Hc4+JhivMopT09CQ=="
 }
