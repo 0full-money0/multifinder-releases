@@ -3,10 +3,61 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 16,
-  "emis": 1798044678,
+  "seq": 17,
+  "emis": 1798044728,
   "admin": "full_money",
   "apps": [
+   {
+    "num": 2,
+    "id": "pave-the-universe-2",
+    "nom": "Pave The Universe",
+    "description": "Ta planète d'origine t'a envoyé avec ton équipe d'aliens pour une seule mission : paver toute la planète, jusqu'au dernier mètre carré. Creuse, nivelle, taille tes pavés, monte des usines et des robots, et conquiers une petite planète sauvage. Seul ou jusqu'à 8.",
+    "pochette": "bibliotheque/pochettes/2-75e822a2.jpg",
+    "pochette_sha256": "75e822a2506cd15c7d361ee997d3db3c0e6a3e9ca60f953689754193d2ddc068",
+    "version": "1.0.0",
+    "gen": 1,
+    "tag": "app2-pave-the-universe-2-v1.0.0",
+    "index_sha256": "1615971791501872c787ebd513cbb6da6c34919a0fe4f41e84d9c3089eac3338",
+    "index_taille": 5245,
+    "taille_telechargement": 246427865,
+    "taille_installee": 503780111,
+    "obligatoire": true,
+    "verrou": true,
+    "retiree": false,
+    "publiee": 1798044727,
+    "joueurs": "À plusieurs, en ligne",
+    "steam": "5551820",
+    "visuel": "5551820",
+    "image": "steam",
+    "version_programme": "",
+    "droits": {
+     "reponse": "oui",
+     "licence": ""
+    },
+    "temoins": [
+     {
+      "p": "PaveTheUniverse.exe",
+      "t": 667136,
+      "e": "285b3c1c804c8477889ccd2cc189011d"
+     },
+     {
+      "p": "GameAssembly.dll",
+      "t": 61966336,
+      "e": "52ad805ab3d72ba82c3db602d9ebc00c"
+     },
+     {
+      "p": "PaveTheUniverse_Data/globalgamemanagers",
+      "t": 531316,
+      "e": "c8f8ded2b5bf01fdaa60f73daedbc062"
+     },
+     {
+      "p": "PaveTheUniverse_Data/level0",
+      "t": 104416,
+      "e": "e35c2e5244f85642d716bf24a7b5e10b"
+     }
+    ],
+    "cle_magasin": "y2lldVbZ0ZOxLZu/KAuI/TmwqrhFe0/Z"
+   },
    {
     "num": 1,
     "id": "pave-the-universe",
@@ -76,5 +127,5 @@
    "url": "https://multifinder.multifinder.workers.dev"
   }
  },
- "sig": "SUy+5gADsQStIdvjnJpCwdWKRShM6TjZUV+xQZyBs9el+4CqECz7ksu7uuXYu0H/tbcU337ucfTv+Gzt+2lIDA=="
+ "sig": "LqIRhVy99JC8Xk2DPeGqJ/PZUOyi3Iutr+G9dSofOhA2CL2pHFnnDMuodpsbG42gDYSnqIf/VzDsyn1gS/7NCA=="
 }
