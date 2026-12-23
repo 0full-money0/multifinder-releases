@@ -1,6 +1,6 @@
 {
-  "version": "2.3.2",
-  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.3.2/MultiFinder_Setup.exe",
-  "sha256": "51d177c0f1be85694267f2223b1ee372179042f326ee1313c6ab43415eecc0db",
-  "notes": "Si un ancien MultiFinder est resté bloqué, l'app te le dit et sait le fermer. Et tout le monde peut maintenant installer MultiFinder, puis demander sa licence à la première ouverture."
+  "version": "2.4.0",
+  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.4.0/MultiFinder_Setup.exe",
+  "sha256": "93898b628c49bf63dfea3c7d5c5042cbbf44c47def91e216212b667997377ca8",
+  "notes": "Le Magasin se met à jour beaucoup plus vite : un nouveau jeu arrive en quelques minutes. Et les collaborateurs peuvent proposer un jeu."
 }
