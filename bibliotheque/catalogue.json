@@ -3,8 +3,8 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 10,
-  "emis": 1798016144,
+  "seq": 11,
+  "emis": 1798019354,
   "admin": "full_money",
   "apps": [
    {
@@ -91,5 +91,5 @@
    "url": "https://multifinder.multifinder.workers.dev"
   }
  },
- "sig": "R1oiA2PDv4OHLoAR/ubihzRS/ObiENnaYtoDWH973sUA03BpcFQ0egl0PQiHTAJZ20vhvZ+hgf1qzD3u4h48Dg=="
+ "sig": "SVltvN1InkKjZeeiKwlBR9mDGviq2nNifb79o++Ucm9kg/Jruheg6xPPIki11JIoilmIpVmBO3rP6Y87OgETDw=="
 }
