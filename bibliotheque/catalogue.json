@@ -3,8 +3,8 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 2,
-  "emis": 1797935889,
+  "seq": 3,
+  "emis": 1797984835,
   "admin": "full_money",
   "apps": [
    {
@@ -24,9 +24,48 @@
     "obligatoire": true,
     "verrou": true,
     "retiree": false,
-    "publiee": 1797935888
+    "publiee": 1797935888,
+    "joueurs": "",
+    "steam": "",
+    "visuel": "",
+    "image": "",
+    "version_programme": "",
+    "droits": {
+     "reponse": "",
+     "licence": ""
+    },
+    "temoins": [],
+    "cle_magasin": "YGtH9vzXIcupb2YiB3HPckWD6FuGhbWZ"
    }
-  ]
+  ],
+  "steam": [],
+  "magasin": {
+   "gen": 1
+  },
+  "gratuit": {
+   "creer": true,
+   "joueurs": 4,
+   "salons": 1,
+   "jours_semaine": 2,
+   "minutes": 60,
+   "attente": 60,
+   "minutes_jour": 0,
+   "bonus_minutes": 30,
+   "bonus_jour": 2,
+   "jeux_semaine": 2
+  },
+  "pro": {
+   "creer": true,
+   "joueurs": 0,
+   "salons": 0,
+   "jours_semaine": 0,
+   "minutes": 0,
+   "attente": 0,
+   "minutes_jour": 0,
+   "bonus_minutes": 0,
+   "bonus_jour": 0,
+   "jeux_semaine": 10
+  }
  },
- "sig": "fM+osOUU/S2dtnYrF9purbh4K7ZQ2FMiep5jAVvoXpfGH0qge0X5mv8QEutm+DGsXwNGSv19KRnjTjlw7HdABw=="
+ "sig": "axFtBXXKBOTDuB08IH8CqQQdFiMoInrjig5Kd/7GnI/JQZrPybjgJf7EWOSvHwJaDupl35B30+mOedGH34D5Cg=="
 }
