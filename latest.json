@@ -1,6 +1,6 @@
 {
-  "version": "2.3.1",
-  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.3.1/MultiFinder_Setup.exe",
-  "sha256": "d0ed6b0f3bb501d9ffa70a5748737b48af002913916f29b7833bb699668afa4a",
-  "notes": "Un pseudo déjà pris est maintenant refusé : MultiFinder te le dit et tu en choisis un autre."
+  "version": "2.3.2",
+  "url": "https://github.com/0full-money0/multifinder-releases/releases/download/v2.3.2/MultiFinder_Setup.exe",
+  "sha256": "51d177c0f1be85694267f2223b1ee372179042f326ee1313c6ab43415eecc0db",
+  "notes": "Si un ancien MultiFinder est resté bloqué, l'app te le dit et sait le fermer. Et tout le monde peut maintenant installer MultiFinder, puis demander sa licence à la première ouverture."
 }
