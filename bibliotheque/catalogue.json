@@ -3,8 +3,8 @@
  "kid": "ca6a8b46",
  "doc": {
   "v": 1,
-  "seq": 5,
-  "emis": 1797997701,
+  "seq": 6,
+  "emis": 1797997767,
   "admin": "full_money",
   "apps": [
    {
@@ -23,7 +23,7 @@
     "taille_installee": 503780121,
     "obligatoire": true,
     "verrou": true,
-    "retiree": false,
+    "retiree": true,
     "publiee": 1797935888,
     "joueurs": "À plusieurs, en ligne",
     "steam": "5551820",
@@ -70,5 +70,5 @@
    "url": "https://multifinder.multifinder.workers.dev"
   }
  },
- "sig": "yRwVKBx8LGv3YcloDSCTrR0KiR3cvrtpaO+BoZxwSonqZnPhcWYo+rMNlX1k6NHnE9qsbkw3te2BhUlq5IXhCw=="
+ "sig": "8npW4uGqmkA+ESu22gI+TgLwWfV3BDURCEx5J1CVzDMPORtM+cmMlkMQcZUmAggccJoFwj7wqe3Xx+/n/a7FCQ=="
 }
